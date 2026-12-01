@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/chetanhp1207/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/chetanhp1207/DSA/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/chetanhp1207/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/chetanhp1207/DSA/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/chetanhp1207/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/chetanhp1207/DSA/tree/master/0202-happy-number) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/chetanhp1207/DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/chetanhp1207/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/chetanhp1207/DSA/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/chetanhp1207/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/chetanhp1207/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/chetanhp1207/DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/chetanhp1207/DSA/tree/master/0136-single-number) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/chetanhp1207/DSA/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/chetanhp1207/DSA/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chetanhp1207/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/chetanhp1207/DSA/tree/master/1572-matrix-diagonal-sum) |
