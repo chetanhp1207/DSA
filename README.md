@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/chetanhp1207/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/chetanhp1207/DSA/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/chetanhp1207/DSA/tree/master/0371-sum-of-two-integers) |
+| [0441-arranging-coins](https://github.com/chetanhp1207/DSA/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/chetanhp1207/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/chetanhp1207/DSA/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/chetanhp1207/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/chetanhp1207/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/chetanhp1207/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/chetanhp1207/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0441-arranging-coins](https://github.com/chetanhp1207/DSA/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/chetanhp1207/DSA/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chetanhp1207/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/chetanhp1207/DSA/tree/master/1539-kth-missing-positive-number) |
