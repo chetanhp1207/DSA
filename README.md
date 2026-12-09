@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/chetanhp1207/DSA/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/chetanhp1207/DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/chetanhp1207/DSA/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chetanhp1207/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/chetanhp1207/DSA/tree/master/1544-make-the-string-great) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/chetanhp1207/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/chetanhp1207/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/chetanhp1207/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/chetanhp1207/DSA/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/chetanhp1207/DSA/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/chetanhp1207/DSA/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/chetanhp1207/DSA/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/chetanhp1207/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -336,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/chetanhp1207/DSA/tree/master/0278-first-bad-version) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/chetanhp1207/DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
